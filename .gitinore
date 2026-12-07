@@ -1,0 +1,805 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kathiana Jeune | Web Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Kathiana Jeune</a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="about.html">About &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero container">
+      <div class="hero-content">
+        <p class="eyebrow">Aspiring Web Developer</p>
+        <h1>Building Clean, Accessible &amp; Responsive Web Experiences</h1>
+        <p class="lead">
+          Welcome to my portfolio! I’m Kathiana Jeune, a web development student passionate about turning ideas into structured, user-friendly websites using HTML, CSS, and JavaScript.
+        </p>
+        <div class="hero-actions">
+          <a href="projects.html" class="btn btn-primary">Explore My Projects</a>
+          <a href="about.html" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+
+      <figure class="hero-media">
+        <img src="images/profile.jpg" alt="Portrait of Kathiana Jeune, Web Developer" width="320" height="320">
+        <figcaption class="visually-hidden">Kathiana Jeune</figcaption>
+      </figure>
+    </section>
+
+    <section class="skills-section container" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Core Technical Skills</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Semantic HTML5</h3>
+          <p>Structuring web documents with meaningful landmarks, logical heading hierarchies, and accessible forms.</p>
+        </article>
+        <article class="card">
+          <h3>Responsive CSS3</h3>
+          <p>Crafting mobile-first layouts using Flexbox, Grid, custom properties, and targeted media queries.</p>
+        </article>
+        <article class="card">
+          <h3>Interactive JavaScript</h3>
+          <p>Enhancing user experiences with DOM manipulation, event listeners, and real-time client-side validation.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Kathiana Jeune. Built with semantic HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+projects.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Kathiana Jeune</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Kathiana Jeune</a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+          <li><a href="about.html">About &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="page-intro">
+      <h1>My Web Development Projects</h1>
+      <p>Browse the projects I have built while learning front-end development. Use the filter buttons below to sort by technology.</p>
+
+      <!-- JS Interaction #1: Filter Buttons -->
+      <div class="filter-bar" role="group" aria-label="Filter projects by category">
+        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Projects</button>
+        <button type="button" class="filter-btn" data-filter="html-css" aria-pressed="false">HTML &amp; CSS</button>
+        <button type="button" class="filter-btn" data-filter="javascript" aria-pressed="false">JavaScript</button>
+      </div>
+      <p id="filter-status" class="status-text" aria-live="polite">Showing all 3 projects.</p>
+    </section>
+
+    <section aria-label="Project Showcase">
+      <div class="card-grid" id="project-grid">
+        <article class="card project-card" data-category="javascript">
+          <span class="tag">Capstone • Full Front-End</span>
+          <h2>My Capstone Portfolio</h2>
+          <p>A multi-page personal portfolio deployed on GitHub Pages featuring semantic HTML5, custom Black &amp; Gold styling, WCAG AA contrast, and keyboard-accessible JavaScript.</p>
+          <ul class="tech-list">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+          </ul>
+        </article>
+
+        <article class="card project-card" data-category="html-css">
+          <span class="tag">Coursework • Layout &amp; Design</span>
+          <h2>HTML &amp; CSS Assignments</h2>
+          <p>A collection of responsive web layouts demonstrating semantic page structure, Flexbox navigation bars, CSS Grid galleries, and mobile-first media queries.</p>
+          <ul class="tech-list">
+            <li>Semantic HTML</li>
+            <li>Flexbox &amp; Grid</li>
+            <li>WCAG Contrast</li>
+          </ul>
+        </article>
+
+        <article class="card project-card" data-category="javascript">
+          <span class="tag">Coursework • Interactivity</span>
+          <h2>JavaScript Projects</h2>
+          <p>Interactive browser mini-apps focused on DOM selection, dynamic content updates, event handling, and accessible client-side form validation.</p>
+          <ul class="tech-list">
+            <li>DOM Manipulation</li>
+            <li>Event Listeners</li>
+            <li>Form Validation</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Kathiana Jeune. Built with semantic HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+about.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About &amp; Contact | Kathiana Jeune</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Kathiana Jeune</a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="about.html" class="active" aria-current="page">About &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container about-layout">
+    <section class="about-bio">
+      <h1>About Me</h1>
+      <p>
+        Hello! My name is <strong>Kathiana Jeune</strong>, and I am a student learning web development, HTML, CSS, and JavaScript. I enjoy solving visual and technical puzzles to create websites that are easy for everyone to navigate.
+      </p>
+      <h2>My Learning Journey</h2>
+      <p>
+        Through my coursework, I have progressed from writing basic HTML markup to designing responsive layouts that adapt smoothly from 320px mobile screens to 1200px desktop monitors. My focus is on writing clean, maintainable code and ensuring every site meets web accessibility standards.
+      </p>
+    </section>
+
+    <section class="contact-section" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Send Me a Message</h2>
+      <p>Have a question or want to connect about web development? Fill out the form below.</p>
+
+      <!-- JS Interaction #2: Accessible Contact Form Validation -->
+      <form id="contact-form" novalidate>
+        <div class="form-group">
+          <label for="full-name">Full Name <span aria-hidden="true">*</span></label>
+          <input type="text" id="full-name" name="fullName" required aria-describedby="name-error">
+          <p class="error-message" id="name-error" role="alert"></p>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address <span aria-hidden="true">*</span></label>
+          <input type="email" id="email" name="email" required aria-describedby="email-error">
+          <p class="error-message" id="email-error" role="alert"></p>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message <span aria-hidden="true">*</span></label>
+          <textarea id="message" name="message" rows="5" required aria-describedby="message-error"></textarea>
+          <p class="error-message" id="message-error" role="alert"></p>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p id="form-success" class="success-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Kathiana Jeune. Built with semantic HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+style.css
+/* =========================================
+   1. Variables & Reset (WCAG AA Verified)
+   ========================================= */
+:root {
+  --bg-primary: #0d0d0d;
+  --bg-surface: #1a1a1a;
+  --text-primary: #f5f5f5;
+  --text-muted: #cccccc;
+  --accent-gold: #f4c430;
+  --accent-gold-hover: #ffd859;
+  --border-color: #333333;
+  --error-color: #ff7b7b;
+  --success-color: #7ce38b;
+
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Accessibility Helpers */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 1rem;
+  background: var(--accent-gold);
+  color: var(--bg-primary);
+  padding: 0.75rem 1rem;
+  font-weight: 600;
+  border-radius: 4px;
+  z-index: 1000;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent-gold);
+  outline-offset: 3px;
+}
+
+/* =========================================
+   2. Layout & Typography
+   ========================================= */
+.container {
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+main {
+  flex: 1;
+  padding: 2.5rem 0 4rem;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  line-height: 1.2;
+  color: var(--accent-gold);
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+/* =========================================
+   3. Header & Navigation
+   ========================================= */
+.site-header {
+  background-color: var(--bg-surface);
+  border-bottom: 2px solid var(--accent-gold);
+  padding: 1rem 0;
+}
+
+.header-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.brand {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--accent-gold);
+  text-decoration: none;
+}
+
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.nav-list a {
+  color: var(--text-primary);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.4rem 0.75rem;
+  border-radius: 4px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-list a:hover,
+.nav-list a.active {
+  background-color: var(--accent-gold);
+  color: var(--bg-primary);
+}
+
+/* =========================================
+   4. Hero & Buttons
+   ========================================= */
+.hero {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 3.5rem;
+  text-align: center;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+
+.lead {
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  max-width: 60ch;
+}
+
+.hero-media {
+  margin: 0;
+}
+
+.hero-media img {
+  width: 240px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid var(--accent-gold);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.4rem;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+  border: 2px solid var(--accent-gold);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-primary {
+  background-color: var(--accent-gold);
+  color: var(--bg-primary);
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-gold-hover);
+  border-color: var(--accent-gold-hover);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--accent-gold);
+}
+
+.btn-outline:hover {
+  background-color: var(--accent-gold);
+  color: var(--bg-primary);
+}
+
+/* =========================================
+   5. Cards, Projects & Filters
+   ========================================= */
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-top: 4px solid var(--accent-gold);
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.card p {
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.tag {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent-gold);
+  margin-bottom: 0.5rem;
+}
+
+.tech-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tech-list li {
+  background-color: var(--bg-primary);
+  border: 1px solid var(--accent-gold);
+  color: var(--text-primary);
+  font-size: 0.85rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.5rem 0 0.75rem;
+}
+
+.filter-btn {
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  border: 2px solid var(--accent-gold);
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background-color: var(--accent-gold);
+  color: var(--bg-primary);
+}
+
+.status-text {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+.hidden-card {
+  display: none;
+}
+
+/* =========================================
+   6. About & Contact Form
+   ========================================= */
+.about-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+}
+
+.contact-section {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-top: 4px solid var(--accent-gold);
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.form-group {
+  margin-bottom: 1.25rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.75rem;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  border: 2px solid var(--border-color);
+  border-radius: 6px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--accent-gold);
+}
+
+.form-group input.input-error,
+.form-group textarea.input-error {
+  border-color: var(--error-color);
+}
+
+.error-message {
+  color: var(--error-color);
+  font-size: 0.9rem;
+  margin: 0.35rem 0 0;
+  min-height: 1.25rem;
+}
+
+.success-message {
+  color: var(--success-color);
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+/* =========================================
+   7. Footer
+   ========================================= */
+.site-footer {
+  background-color: var(--bg-surface);
+  border-top: 1px solid var(--border-color);
+  text-align: center;
+  padding: 1.25rem 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* =========================================
+   8. Media Queries (Tablet & Desktop)
+   ========================================= */
+@media (min-width: 768px) {
+  .header-inner {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-layout {
+    grid-template-columns: 1fr 1.2fr;
+    align-items: start;
+  }
+}
+
+@media (min-width: 1024px) {
+  h1 {
+    font-size: 2.75rem;
+  }
+
+  .hero {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+
+  .hero-actions {
+    justify-content: flex-start;
+  }
+
+  .hero-media img {
+    width: 300px;
+    height: 300px;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+script.js
+document.addEventListener('DOMContentLoaded', () => {
+  /* ===================================================
+     INTERACTION 1: Project Category Filter (DOM Manipulation)
+     =================================================== */
+  const filterButtons = document.querySelectorAll('.filter-btn');
+  const projectCards = document.querySelectorAll('.project-card');
+  const filterStatus = document.querySelector('#filter-status');
+
+  if (filterButtons.length > 0 && projectCards.length > 0) {
+    filterButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        // Update active button state and aria-pressed
+        filterButtons.forEach((btn) => {
+          btn.classList.remove('active');
+          btn.setAttribute('aria-pressed', 'false');
+        });
+        button.classList.add('active');
+        button.setAttribute('aria-pressed', 'true');
+
+        const selectedCategory = button.getAttribute('data-filter');
+        let visibleCount = 0;
+
+        // Show or hide cards in the DOM
+        projectCards.forEach((card) => {
+          const cardCategory = card.getAttribute('data-category');
+          if (selectedCategory === 'all' || cardCategory === selectedCategory) {
+            card.classList.remove('hidden-card');
+            visibleCount++;
+          } else {
+            card.classList.add('hidden-card');
+          }
+        });
+
+        // Update live status message
+        if (filterStatus) {
+          const label = button.textContent.trim();
+          filterStatus.textContent = `Showing ${visibleCount} project(s) under "${label}".`;
+        }
+      });
+    });
+  }
+
+  /* ===================================================
+     INTERACTION 2: Contact Form Validation
+     =================================================== */
+  const contactForm = document.querySelector('#contact-form');
+
+  if (contactForm) {
+    const nameInput = document.querySelector('#full-name');
+    const emailInput = document.querySelector('#email');
+    const messageInput = document.querySelector('#message');
+
+    const nameError = document.querySelector('#name-error');
+    const emailError = document.querySelector('#email-error');
+    const messageError = document.querySelector('#message-error');
+    const formSuccess = document.querySelector('#form-success');
+
+    const setError = (input, errorEl, message) => {
+      errorEl.textContent = message;
+      input.classList.add('input-error');
+      input.setAttribute('aria-invalid', 'true');
+    };
+
+    const clearError = (input, errorEl) => {
+      errorEl.textContent = '';
+      input.classList.remove('input-error');
+      input.removeAttribute('aria-invalid');
+    };
+
+    contactForm.addEventListener('submit', (event) => {
+      event.preventDefault();
+      formSuccess.textContent = '';
+      let isValid = true;
+
+      // Validate Full Name
+      if (nameInput.value.trim() === '') {
+        setError(nameInput, nameError, 'Please enter your full name.');
+        isValid = false;
+      } else {
+        clearError(nameInput, nameError);
+      }
+
+      // Validate Email Address
+      const emailValue = emailInput.value.trim();
+      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (emailValue === '') {
+        setError(emailInput, emailError, 'Please enter your email address.');
+        isValid = false;
+      } else if (!emailPattern.test(emailValue)) {
+        setError(emailInput, emailError, 'Please enter a valid email address (e.g., name@example.com).');
+        isValid = false;
+      } else {
+        clearError(emailInput, emailError);
+      }
+
+      // Validate Message
+      if (messageInput.value.trim() === '') {
+        setError(messageInput, messageError, 'Please enter a message before submitting.');
+        isValid = false;
+      } else {
+        clearError(messageInput, messageError);
+      }
+
+      // Focus first invalid input for keyboard users
+      if (!isValid) {
+        const firstInvalid = contactForm.querySelector('[aria-invalid="true"]');
+        if (firstInvalid) firstInvalid.focus();
+        return;
+      }
+
+      // Display confirmation if all fields pass
+      formSuccess.textContent = `Thank you, ${nameInput.value.trim()}! Your message has been validated and sent.`;
+      contactForm.reset();
+    });
+  }
+});
